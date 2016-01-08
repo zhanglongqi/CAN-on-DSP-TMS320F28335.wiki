@@ -4,7 +4,7 @@ A data transmission protocol is defined to make sure the data transfer accurate 
 
 The whole protocol consist of three layer, as shown in the figure:
 
-![CAN bus architecture][CAN bus architecture]
+![CAN bus architecture][CAN-bus-architecture]
 
 The main advantage of CAN over alternative networks is the high reliability.
 CAN controller and interface cost are as low as legacy data transmission products and
@@ -31,6 +31,6 @@ ignored. If this filter is not used by a system designer, much of a node's µC p
 sorting through messages that are not needed.
 
 
-[CAN bus architecture](http://ww3.sinaimg.cn/large/64820d0dgw1ezru4lzs9pj20iz0a2wg6.jpg)
-[Detail of a Typical CAN node ](http://ww1.sinaimg.cn/large/64820d0dgw1ezru8ds8d1j20lk08wabx.jpg)
+[CAN-bus-architecture](http://ww3.sinaimg.cn/large/64820d0dgw1ezru4lzs9pj20iz0a2wg6.jpg)
+[Detail of a Typical CAN node](http://ww1.sinaimg.cn/large/64820d0dgw1ezru8ds8d1j20lk08wabx.jpg)
 [CAN bus data flow](http://ww3.sinaimg.cn/large/64820d0dgw1ezruav828ij20ga05kmy3.jpg)
