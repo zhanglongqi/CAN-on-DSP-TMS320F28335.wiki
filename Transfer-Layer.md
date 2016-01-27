@@ -5,11 +5,11 @@ The bus timing parameters for the CAN controller IC that determine operation of 
 The base [CAN protocol][CAN protocol] we use here is [2.0B][2.0B]
 
 
-1 Bus Speed
+1. Bus Speed
 General System Requirements
 The nominal bus speed shall be 1 Mbps.
 
-2 Bit Sampling – Timing
+2. Bit Sampling – Timing
 The sample point shall be set to occur at 80% of the bit interval.
 
 [CAN protocol]: https://en.wikipedia.org/wiki/CAN_bus
