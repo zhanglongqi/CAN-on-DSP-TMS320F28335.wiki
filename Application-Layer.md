@@ -6,9 +6,9 @@ converter or battery converter. In this way, we can process the data in
 different way in the application.
 
 
-| Byte |  7 |  6 |  5 |   4   |     3     |     2     |     1     |     0     |
-|------|----|----|----|-------|-----------|-----------|-----------|-----------|
-| Data |0x00|0x00|0x00| Index |Float.byte3|Float.byte2|Float.byte1|Float.byte0|
+| Byte |   4   |     3     |     2     |     1     |     0     |
+|------|-------|-----------|-----------|-----------|-----------|
+| Data | Index |Float.byte3|Float.byte2|Float.byte1|Float.byte0|
 
 
 Every data frame in a message consist of one index and one 32bits float data as
@@ -18,8 +18,7 @@ shown in above table.
 All the data are defined by the DSP firmware developer based on the device requirement in a
 fixed format.
 
-The corresponding index value is located in `Dropbox/documents/EIRP-4/Jianfang/EMS/Information
- to be exchanged in SCADA/`
+The corresponding index value is located in chapter Message-Table.
 
 
 One 32bits float value can be sent at one call of function `send_data(int16
