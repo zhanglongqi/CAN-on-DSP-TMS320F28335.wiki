@@ -11,7 +11,7 @@ different way in the application.
 | Data | Index |Float.byte3|Float.byte2|Float.byte1|Float.byte0|
 
 
-Every data frame in a message consist of one index and one 32bits float data as
+Every data frame in a message consist of one index and one [32bits float][32bits float] data as
 shown in above table.
 
 
@@ -29,3 +29,4 @@ The detail of operation is introduced in the chapter
 
 [29-Bit-Identifier]:http://ww2.sinaimg.cn/large/64820d0dgw1ezruzdsjtaj20mg02ydg9.jpg
 [Sending-Data]:https://github.com/zhanglongqi/CAN-on-DSP-TMS320F28335/wiki/Sending-Data
+[32bits float]:https://en.wikipedia.org/wiki/Single-precision_floating-point_format
