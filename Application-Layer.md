@@ -6,12 +6,12 @@ converter or battery converter. In this way, we can process the data in
 different way in the application.
 
 
-| Byte |   4   |     3     |     2     |     1     |     0     |
-|------|-------|-----------|-----------|-----------|-----------|
-| Data | Index |Float.byte3|Float.byte2|Float.byte1|Float.byte0|
+| Byte |   6   |     5,4     |     3,2     |     1,0     |
+|------|-------|-------------|-------------|-------------|
+| Data | Index |    data 2   |    data 1   |    data 0   |
 
 
-Every data frame in a message consist of one index and one [32bits float][32bits float] data as
+Every data frame in a message consist of one index and one 3 uint16 data as
 shown in above table.
 
 
@@ -21,8 +21,7 @@ fixed format.
 The corresponding index value is located in chapter Message-Table.
 
 
-One 32bits float value can be sent at one call of function `send_data(int16
-  MBXnbr, char data_index, union CAN_DATA_UNION *data)`
+One 32bits float value can be sent at one call of function `void send_data(int16 MBXnbr, struct CAN_DATA can_data)`
 
 The detail of operation is introduced in the chapter
 [Sending Data][Sending-Data].
